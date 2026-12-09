@@ -25,17 +25,19 @@
   .app { display:flex; gap:16px; align-items:flex-start; }
   .app img { flex:none; width:56px; height:56px; }
   .app .eu { border-radius:12px; }
-  .brand h1 { margin:0 0 12px; line-height:0; }
-  .brand img { display:block; width:100%; max-width:360px; height:auto; border-radius:14px; }
+  .brand { background:#d9d9d9; border-radius:16px; padding:20px 16px; margin:0 0 12px; }
+  .brand h1 { margin:0; line-height:0; }
+  .brand img { display:block; width:100%; max-width:240px; height:auto; margin:0 auto; }
+  .tagline { text-align:center; color:var(--muted); margin:0 0 32px; }
   footer { color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); margin-top:48px; padding-top:16px; }
 </style>
 </head>
 <body>
 <main>
-<div class="brand">
-  <h1><img src="/vnv-logo-360.webp" srcset="/vnv-logo-720.webp 2x" width="360" height="271" alt="V &amp; V Tech Solutions – Vision and Value"></h1>
-  <p class="meta">Vision and Value · Mobile and desktop apps for the World</p>
-</div>
+<header class="brand">
+  <h1><img src="/vnv-logo-360.webp" srcset="/vnv-logo-720.webp 2x" width="240" height="181" alt="V &amp; V Tech Solutions – Vision and Value"></h1>
+</header>
+<p class="tagline">Vision and Value · Mobile and desktop apps for the World</p>
 
 <h2>Our apps</h2>
 
