@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>V &amp; V Tech Solutions – Mobile and desktop apps</title>
 <meta name="description" content="V &amp; V Tech Solutions (Vision and Value), Kolkata, develops and publishes mobile and desktop apps, including Shubho Parinay (matrimony) and Eurekord - Voice Recorder.">
+<link rel="icon" type="image/png" sizes="32x32" href="/vnv-icon-32.png">
+<link rel="apple-touch-icon" href="/vnv-icon-180.png">
 <style>
   :root { --bg:#ffffff; --text:#1d1d1f; --muted:#5f6368; --line:#e3e3e8; --accent:#c62828; --box:#f6f6f8; }
   @media (prefers-color-scheme: dark) {
@@ -20,28 +22,45 @@
   .card h2, .card h3 { margin:0 0 4px; font-size:1.2rem; }
   a { color:var(--accent); }
   address { font-style:normal; color:var(--muted); }
+  .app { display:flex; gap:16px; align-items:flex-start; }
+  .app img { flex:none; width:56px; height:56px; }
+  .app .eu { border-radius:12px; }
+  .brand { display:flex; gap:16px; align-items:center; margin:0 0 32px; }
+  .brand img { flex:none; width:64px; height:64px; border-radius:14px; border:1px solid var(--line); }
+  .brand .meta { margin:0; }
   footer { color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); margin-top:48px; padding-top:16px; }
 </style>
 </head>
 <body>
 <main>
-<h1>V &amp; V Tech Solutions</h1>
-<p class="meta">Vision and Value · Mobile and desktop apps for the World</p>
+<div class="brand">
+  <img src="/vnv-mark-96.webp" srcset="/vnv-mark-192.webp 2x" width="64" height="64" alt="V &amp; V Tech Solutions logo">
+  <div>
+    <h1>V &amp; V Tech Solutions</h1>
+    <p class="meta">Vision and Value · Mobile and desktop apps for the World</p>
+  </div>
+</div>
 
 <h2>Our apps</h2>
 
-<div class="card">
+<div class="card app">
+  <img class="eu" src="/eurekord/eurekord-icon-96.webp" srcset="/eurekord/eurekord-icon-192.webp 2x" width="56" height="56" alt="Eurekord icon">
+  <div>
   <h3>Eurekord - Voice Recorder</h3>
   <p>A voice recorder for Android with scheduled recording, editing and a volume button shortcut. Your recordings stay on your phone.</p>
   <p><a href="/eurekord/privacy">Privacy Policy</a> · <a href="/eurekord/terms">Terms of Use</a> · <a href="/eurekord/delete-data">Delete your data</a><br>
   Support: <a href="mailto:support.recorder@vnvtechsolutions.com">support.recorder@vnvtechsolutions.com</a></p>
+  </div>
 </div>
 
-<div class="card">
+<div class="card app">
+  <img src="/shubhoparinay/shubhoparinay-logo-96.webp" srcset="/shubhoparinay/shubhoparinay-logo-192.webp 2x" width="56" height="56" alt="Shubho Parinay logo">
+  <div>
   <h3>Shubho Parinay <span lang="bn">(শুভ পরিণয়)</span></h3>
   <p>A matrimonial matchmaking app that helps eligible individuals create profiles, discover compatible matches and communicate respectfully for the purpose of marriage.</p>
   <p><a href="/shubhoparinay/">About the app</a> · <a href="/shubhoparinay/delete-account">Delete your account</a><br>
   Support: <a href="mailto:support.shubhoparinay@vnvtechsolutions.com">support.shubhoparinay@vnvtechsolutions.com</a></p>
+  </div>
 </div>
 
 <h2 id="about">About / Contact</h2>
