@@ -1,78 +1,408 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Delete your data – Eurekord – V &amp; V Tech Solutions</title>
-<meta name="description" content="How to delete your recordings and other data used by the Eurekord - Voice Recorder app by V & V Tech Solutions.">
-<link rel="icon" type="image/png" sizes="32x32" href="/eurekord/eurekord-icon-32.png">
-<link rel="apple-touch-icon" href="/eurekord/eurekord-icon-180.png">
-<style>
-  :root { --bg:#ffffff; --text:#1d1d1f; --muted:#5f6368; --line:#e3e3e8; --accent:#c62828; --box:#f6f6f8; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#121216; --text:#ececf1; --muted:#a3a3ad; --line:#2c2c34; --accent:#ff6b6b; --box:#1c1c22; }
-  }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
-  h1 { font-size:1.9rem; line-height:1.25; margin:0 0 4px; }
-  h2 { font-size:1.25rem; margin:40px 0 8px; padding-top:8px; border-top:1px solid var(--line); }
-  h3 { font-size:1.05rem; margin:24px 0 4px; }
-  p, li { color:var(--text); }
-  .meta { color:var(--muted); margin:0 0 24px; }
-  .box { background:var(--box); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin:20px 0; }
-  .box ul { margin:8px 0 0; padding-left:20px; }
-  a { color:var(--accent); }
-  table { width:100%; border-collapse:collapse; margin:12px 0; font-size:.95rem; }
-  th, td { text-align:left; vertical-align:top; padding:8px 10px; border-bottom:1px solid var(--line); }
-  th { color:var(--muted); font-weight:600; }
-  .scroll { overflow-x:auto; }
-  nav ol { padding-left:20px; columns:2; column-gap:32px; }
-  @media (max-width:560px) { nav ol { columns:1; } }
-  address { font-style:normal; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Delete your data | Eurekord - Voice Recorder</title>
+
+  <meta
+    name="description"
+    content="How to delete the data used by Eurekord - Voice Recorder, in English and Bengali."
+  >
+
+  <link rel="icon" type="image/png" sizes="32x32" href="/eurekord/eurekord-icon-32.png">
+  <link rel="apple-touch-icon" href="/eurekord/eurekord-icon-180.png">
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f4f6fa;
+      color: #1d2330;
+      font-family: Arial, "Noto Sans Bengali", sans-serif;
+      line-height: 1.8;
+      overflow-wrap: anywhere;
+    }
+
+    header {
+      padding: 36px 20px;
+      background: #0e2a5c;
+      color: #ffffff;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 5vw, 34px);
+      line-height: 1.4;
+    }
+
+    header p {
+      margin: 0;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 30px;
+      background: #ffffff;
+      border: 1px solid #dbe4ef;
+      border-radius: 14px;
+    }
+
+    h2,
+    h3 {
+      color: #0e2a5c;
+      line-height: 1.5;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    h3 {
+      margin-top: 28px;
+    }
+
+    a {
+      color: #0e2a5c;
+      text-underline-offset: 3px;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #0e2a5c;
+      outline-offset: 4px;
+    }
+
+    code {
+      font-size: 0.92em;
+    }
+
+    .details {
+      padding: 18px;
+      background: #eef4fb;
+      border-radius: 10px;
+    }
+
+    .details p {
+      margin: 6px 0;
+    }
+
+    .language-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin: 22px 0;
+    }
+
+    .email-button {
+      display: inline-block;
+      max-width: 100%;
+      margin-top: 10px;
+      padding: 12px 18px;
+      border-radius: 8px;
+      background: #0e2a5c;
+      color: #ffffff;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .table-wrapper {
+      overflow-x: auto;
+      margin: 18px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 12px;
+      border: 1px solid #d3dde9;
+      vertical-align: top;
+      min-width: 140px;
+    }
+
+    th {
+      background: #eef4fb;
+    }
+
+    hr {
+      margin: 36px 0;
+      border: 0;
+      border-top: 1px solid #dbe4ef;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      padding: 0 20px 28px;
+      color: #5a6170;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        margin: 12px;
+        padding: 20px 16px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<main>
-<img src="/eurekord/eurekord-icon-96.webp" srcset="/eurekord/eurekord-icon-192.webp 2x" width="64" height="64" alt="Eurekord icon" style="display:block;border-radius:14px;margin:0 0 12px">
-<h1>Delete your data</h1>
-<p class="meta">Eurekord - Voice Recorder (Android app, package com.vnvtechsolutions.recorder_app) · V &amp; V Tech Solutions</p>
+  <header>
+    <img src="/eurekord/eurekord-icon-96.webp" srcset="/eurekord/eurekord-icon-192.webp 2x" width="80" height="80" alt="Eurekord icon" style="display:block;margin:0 auto 12px;border-radius:18px">
+    <h1>Delete your Eurekord data</h1>
+    <p lang="bn">ইউরেকর্ডের ডেটা মুছুন</p>
+  </header>
 
-<div class="box">
-  <strong>The short version</strong>
-  <ul>
-    <li>Eurekord has no account and no sign-in, so there is no account to delete.</li>
-    <li>Your recordings stay on your phone. We never upload them, so there is nothing on our side to delete for them.</li>
-    <li>You can delete everything on your phone yourself, as described below.</li>
-  </ul>
-</div>
+  <main>
+    <div class="details">
+      <p>
+        <strong>App:</strong>
+        Eurekord - Voice Recorder — Android,
+        package <code>com.vnvtechsolutions.recorder_app</code>
+      </p>
 
-<h2>1. Delete recordings and app data on your phone</h2>
-<p>Recordings, notes, marks, schedules, settings and the technical log stay on your phone until you remove them. You can:</p>
-<ul>
-  <li><strong>Delete recordings in the app</strong>, one by one or several at a time.</li>
-  <li><strong>Clear the app's data:</strong> open your phone's Settings › Apps › Eurekord › Storage › Clear data. This removes everything the app has stored on the phone.</li>
-  <li><strong>Uninstall the app.</strong> Uninstalling normally deletes all of its data. Some phones ask whether to keep the app's data when you uninstall; if you choose to keep it, it stays on the phone until you remove it.</li>
-</ul>
-<p>Copies you made with <em>Share</em> or <em>Save to folder</em> are outside the app. Delete them in the app or folder where you saved them.</p>
+      <p>
+        <strong>Developer:</strong>
+        V &amp; V Tech Solutions
+      </p>
 
-<h2>2. Advertising data (free version)</h2>
-<p>Advertising data is collected by Google and kept under Google's retention policies. You can reset or delete your advertising ID at any time in your phone's Settings (usually Settings › Privacy › Ads, or Settings › Google › Ads). See the <a href="/eurekord/privacy#ads">Advertising section of our Privacy Policy</a>.</p>
+      <p>
+        <strong>Contact:</strong>
+        <a href="mailto:support.recorder@vnvtechsolutions.com">support.recorder@vnvtechsolutions.com</a>
+      </p>
 
-<h2>3. Pro subscription</h2>
-<p>Pro is sold through Google Play, and payments are handled by Google. Uninstalling the app or clearing its data does not cancel a Pro subscription. To cancel, open the Google Play Store › Profile › Payments &amp; subscriptions › Subscriptions.</p>
+      <p>
+        <strong>Last updated / সর্বশেষ হালনাগাদ:</strong>
+        9 December 2026
+      </p>
+    </div>
 
-<h2>4. Emails you sent us</h2>
-<p>If you want us to delete an email conversation with us, write to <a href="mailto:support.recorder@vnvtechsolutions.com?subject=Delete%20my%20emails">support.recorder@vnvtechsolutions.com</a>.</p>
+    <nav class="language-links" aria-label="Choose language">
+      <a href="#english">English</a>
+      <a href="#bangla" lang="bn">বাংলা</a>
+    </nav>
 
-<h2>5. More information and contact</h2>
-<p>Full details are in our <a href="/eurekord/privacy">Privacy Policy</a> and <a href="/eurekord/terms">Terms of Use</a>.</p>
-<address>
-<strong>Bharati Pal</strong>, Grievance Officer<br>
-V &amp; V Tech Solutions<br>
-#7, 15th Floor, Suite #1253, Aurora Waterfront, GN 34/1, GN Block, Salt Lake, Sector 5, Bidhannagar, Kolkata 700091, West Bengal, India<br>
-<a href="mailto:support.recorder@vnvtechsolutions.com">support.recorder@vnvtechsolutions.com</a>
-</address>
-</main>
+    <hr>
+
+    <section id="english" lang="en" aria-labelledby="english-heading">
+      <h2 id="english-heading">English</h2>
+
+      <p>
+        Eurekord has <strong>no account and no sign-in</strong>, so there is no account to delete.
+        Your recordings stay on your phone. We never upload them, so there is nothing on our side to delete for them.
+        You can delete everything on your phone yourself.
+      </p>
+
+      <h3>Delete your data on your phone</h3>
+
+      <ol>
+        <li><strong>Delete recordings in the app</strong>, one by one or several at a time.</li>
+        <li>
+          Or <strong>clear the app's data</strong>: open your phone's
+          Settings › Apps › Eurekord › Storage › <strong>Clear data</strong>.
+          This removes everything the app has stored on the phone.
+        </li>
+        <li>
+          Or <strong>uninstall the app</strong>. Uninstalling normally deletes all of its data.
+          Some phones ask whether to keep the app's data when you uninstall; if you choose to keep it,
+          it stays on the phone until you remove it.
+        </li>
+      </ol>
+
+      <p>
+        Copies you made with <em>Share</em> or <em>Save to folder</em> are outside the app.
+        Delete them in the app or folder where you saved them.
+      </p>
+
+      <h3>Where your data is, and how to delete it</h3>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>Data</th><th>Where it is</th><th>How to delete it</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Recordings, names, notes, marks and edited copies</td>
+              <td>Only on your phone</td>
+              <td>Delete in the app, clear the app's data, or uninstall</td>
+            </tr>
+            <tr>
+              <td>Scheduled recordings and app settings</td>
+              <td>On your phone, and in your own Android backup if you turned it on</td>
+              <td>Clear the app's data or uninstall</td>
+            </tr>
+            <tr>
+              <td>Short technical log</td>
+              <td>Only on your phone. Older entries are removed automatically</td>
+              <td>Clear the app's data or uninstall</td>
+            </tr>
+            <tr>
+              <td>Advertising data (free version)</td>
+              <td>With Google, under Google's retention policies</td>
+              <td>Reset or delete your advertising ID in your phone's Settings (usually Settings › Privacy › Ads, or Settings › Google › Ads)</td>
+            </tr>
+            <tr>
+              <td>Emails you sent us</td>
+              <td>With us, normally no longer than 2 years</td>
+              <td>Ask us to delete them (see below)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Pro subscription</h3>
+
+      <p>
+        Pro is sold through Google Play, and payments are handled by Google.
+        <strong>Uninstalling the app or clearing its data does not cancel a Pro subscription.</strong>
+        To cancel, open the Google Play Store › Profile › Payments &amp; subscriptions › Subscriptions.
+      </p>
+
+      <h3>Emails you sent us</h3>
+
+      <p>
+        If you want us to delete an email conversation with us, write to
+        <a href="mailto:support.recorder@vnvtechsolutions.com">support.recorder@vnvtechsolutions.com</a>
+        with the subject <strong>"Delete my emails"</strong>.
+      </p>
+
+      <p>
+        <a class="email-button" href="mailto:support.recorder@vnvtechsolutions.com?subject=Delete%20my%20emails">Email a deletion request</a>
+      </p>
+
+      <h3>More information and contact</h3>
+
+      <p>
+        Full details are in our <a href="/eurekord/privacy">Privacy Policy</a>
+        and <a href="/eurekord/terms">Terms of Use</a>.
+      </p>
+
+      <p>
+        <strong>Bharati Pal</strong>, Grievance Officer<br>
+        V &amp; V Tech Solutions<br>
+        #7, 15th Floor, Suite #1253, Aurora Waterfront, GN 34/1, GN Block, Salt Lake, Sector 5, Bidhannagar, Kolkata 700091, West Bengal, India<br>
+        <a href="mailto:support.recorder@vnvtechsolutions.com">support.recorder@vnvtechsolutions.com</a>
+      </p>
+    </section>
+
+    <hr>
+
+    <section id="bangla" lang="bn" aria-labelledby="bangla-heading">
+      <h2 id="bangla-heading">বাংলা</h2>
+
+      <p>
+        ইউরেকর্ডে <strong>কোনো অ্যাকাউন্ট বা সাইন-ইন নেই</strong>, তাই মোছার মতো কোনো অ্যাকাউন্টও নেই।
+        আপনার রেকর্ডিং শুধু আপনার ফোনেই থাকে। আমরা সেগুলো কখনো আপলোড করি না, তাই আমাদের কাছে মোছার মতো কিছু নেই।
+        ফোনে থাকা সবকিছু আপনি নিজেই মুছতে পারেন।
+      </p>
+
+      <h3>ফোনে আপনার ডেটা মুছুন</h3>
+
+      <ol>
+        <li><strong>অ্যাপের ভেতরে রেকর্ডিং মুছুন</strong>, একটা একটা করে বা একসঙ্গে কয়েকটা।</li>
+        <li>
+          অথবা <strong>অ্যাপের ডেটা মুছুন</strong>: ফোনের
+          Settings › Apps › Eurekord › Storage › <strong>Clear data</strong>-এ যান।
+          এতে অ্যাপ ফোনে যা রেখেছে, সব মুছে যায়।
+        </li>
+        <li>
+          অথবা <strong>অ্যাপ আনইনস্টল করুন</strong>। আনইনস্টল করলে সাধারণত অ্যাপের সব ডেটা মুছে যায়।
+          কিছু ফোন আনইনস্টলের সময় জিজ্ঞেস করে ডেটা রাখবেন কি না; রাখলে আপনি না মোছা পর্যন্ত তা ফোনে থেকে যায়।
+        </li>
+      </ol>
+
+      <p>
+        <em>Share</em> বা <em>Save to folder</em> দিয়ে যে কপি বানিয়েছেন, সেগুলো অ্যাপের বাইরে।
+        যে অ্যাপ বা ফোল্ডারে রেখেছেন, সেখান থেকে মুছুন।
+      </p>
+
+      <h3>আপনার ডেটা কোথায় থাকে, কীভাবে মুছবেন</h3>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr><th>তথ্য</th><th>কোথায় থাকে</th><th>কীভাবে মুছবেন</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>রেকর্ডিং, নাম, নোট, মার্ক ও এডিট করা কপি</td>
+              <td>শুধু আপনার ফোনে</td>
+              <td>অ্যাপে মুছুন, অ্যাপের ডেটা মুছুন, অথবা আনইনস্টল করুন</td>
+            </tr>
+            <tr>
+              <td>নির্ধারিত রেকর্ডিং ও অ্যাপের সেটিংস</td>
+              <td>আপনার ফোনে, আর Android ব্যাকআপ চালু থাকলে আপনার নিজের ব্যাকআপে</td>
+              <td>অ্যাপের ডেটা মুছুন অথবা আনইনস্টল করুন</td>
+            </tr>
+            <tr>
+              <td>ছোট টেকনিক্যাল লগ</td>
+              <td>শুধু আপনার ফোনে। পুরোনো তথ্য নিজে থেকেই মুছে যায়</td>
+              <td>অ্যাপের ডেটা মুছুন অথবা আনইনস্টল করুন</td>
+            </tr>
+            <tr>
+              <td>বিজ্ঞাপনের ডেটা (ফ্রি সংস্করণ)</td>
+              <td>Google-এর কাছে, Google-এর নিয়ম অনুযায়ী</td>
+              <td>ফোনের Settings থেকে advertising ID রিসেট বা মুছুন (সাধারণত Settings › Privacy › Ads, অথবা Settings › Google › Ads)</td>
+            </tr>
+            <tr>
+              <td>আমাদের পাঠানো আপনার ইমেল</td>
+              <td>আমাদের কাছে, সাধারণত ২ বছরের বেশি নয়</td>
+              <td>আমাদের মুছতে বলুন (নিচে দেখুন)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Pro সাবস্ক্রিপশন</h3>
+
+      <p>
+        Pro কেনা হয় Google Play থেকে, টাকাপয়সা সামলায় Google।
+        <strong>অ্যাপ আনইনস্টল করলে বা তার ডেটা মুছলে Pro সাবস্ক্রিপশন বাতিল হয় না।</strong>
+        বাতিল করতে Google Play Store › Profile › Payments &amp; subscriptions › Subscriptions-এ যান।
+      </p>
+
+      <h3>আমাদের পাঠানো আপনার ইমেল</h3>
+
+      <p>
+        আমাদের সঙ্গে আপনার ইমেল-কথোপকথন মুছতে চাইলে
+        <a href="mailto:support.recorder@vnvtechsolutions.com">support.recorder@vnvtechsolutions.com</a>-এ লিখুন, বিষয় দিন
+        <strong>"Delete my emails"</strong>।
+      </p>
+
+      <p>
+        <a class="email-button" href="mailto:support.recorder@vnvtechsolutions.com?subject=Delete%20my%20emails">মোছার অনুরোধ ইমেল করুন</a>
+      </p>
+
+      <h3>আরও তথ্য ও যোগাযোগ</h3>
+
+      <p>
+        বিস্তারিত আছে আমাদের <a href="/eurekord/privacy">Privacy Policy</a>
+        আর <a href="/eurekord/terms">Terms of Use</a>-এ (ইংরেজিতে)।
+      </p>
+
+      <p>
+        <strong>Bharati Pal</strong>, Grievance Officer<br>
+        V &amp; V Tech Solutions<br>
+        #7, 15th Floor, Suite #1253, Aurora Waterfront, GN 34/1, GN Block, Salt Lake, Sector 5, Bidhannagar, Kolkata 700091, West Bengal, India<br>
+        <a href="mailto:support.recorder@vnvtechsolutions.com">support.recorder@vnvtechsolutions.com</a>
+      </p>
+    </section>
+  </main>
+
+  <footer>© 2026 V &amp; V Tech Solutions</footer>
 </body>
 </html>
