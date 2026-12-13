@@ -8,9 +8,10 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/eurekord/eurekord-icon-32.png">
 <link rel="apple-touch-icon" href="/eurekord/eurekord-icon-180.png">
 <style>
-  :root { --bg:#ffffff; --text:#1d1d1f; --muted:#5f6368; --line:#e3e3e8; --accent:#c62828; --box:#f6f6f8; }
+  :root { color-scheme:light; --bg:#ffffff; --text:#1d1d1f; --muted:#5f6368; --line:#e3e3e8; --accent:#c62828; --box:#f6f6f8; }
+  :root[data-theme="dark"] { color-scheme:dark; --bg:#121216; --text:#ececf1; --muted:#a3a3ad; --line:#2c2c34; --accent:#ff6b6b; --box:#1c1c22; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#121216; --text:#ececf1; --muted:#a3a3ad; --line:#2c2c34; --accent:#ff6b6b; --box:#1c1c22; }
+    :root:not([data-theme="light"]) { color-scheme:dark; --bg:#121216; --text:#ececf1; --muted:#a3a3ad; --line:#2c2c34; --accent:#ff6b6b; --box:#1c1c22; }
   }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
@@ -26,13 +27,17 @@
   @media (max-width:560px) { nav ol { columns:1; } }
   address { font-style:normal; }
   .caps { text-transform:none; font-weight:600; }
+  h3 { font-size:1.05rem; margin:24px 0 4px; }
+  footer { color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); margin-top:48px; padding-top:16px; text-align:center; }
+  footer nav { margin:0 0 6px; }
 </style>
+<script src="/theme.js"></script>
 </head>
 <body>
 <main>
 <img src="/eurekord/eurekord-icon-96.webp" srcset="/eurekord/eurekord-icon-192.webp 2x" width="64" height="64" alt="Eurekord icon" style="display:block;border-radius:14px;margin:0 0 12px">
 <h1>Terms of Use</h1>
-<p class="meta">Eurekord - Voice Recorder (Android app) · V &amp; V Tech Solutions<br>Last updated: 7 December 2026</p>
+<p class="meta">Eurekord - Voice Recorder (Android app) · V &amp; V Tech Solutions<br>Last updated: 13 December 2026</p>
 
 <div class="box">
   <strong>The short version</strong>
@@ -40,7 +45,8 @@
     <li>You must be 18 or older to use the app.</li>
     <li>Your recordings belong to you, and so does the responsibility for them. Record other people only where the law allows it and with their consent where required.</li>
     <li>Phones can stop apps, so scheduled recordings and the volume button shortcut may sometimes fail. Do not rely on the app alone for anything critical.</li>
-    <li>Pro is a subscription billed by Google Play. Monthly and yearly plans renew automatically until you cancel; a free trial turns into a paid plan unless you cancel before it ends.</li>
+    <li>How you buy Pro depends on where you got the app. In the Google Play version, Pro is billed by Google Play: monthly and yearly plans renew automatically until you cancel, and a free trial turns into a paid plan unless you cancel before it ends.</li>
+    <li>In the Indus Appstore and Samsung Galaxy Store versions, Pro is paid through Razorpay as a one-time prepaid payment that never renews, and the free trial never turns into a paid plan.</li>
   </ul>
 </div>
 
@@ -94,8 +100,14 @@
 <p>Your recordings are stored only on your phone. They may be lost if you delete them, uninstall the app, reset or lose your phone, or if the phone's storage fails. Android's cloud backup does not include your recordings (see the <a href="privacy.html#backup">Privacy Policy</a>). To keep a copy of an important recording, use <em>Save to folder</em> or <em>Share</em>. Every edit is saved as a new recording and the original is kept, but you are responsible for keeping your own copies.</p>
 
 <h2 id="pro">7. Pro subscription</h2>
+<p>Eurekord is available from Google Play and from the Indus Appstore and Samsung Galaxy Store. What Pro includes and what happens when it ends are the same in every version. How you pay, renew, cancel and get refunds depends on the version you have, as described in sections 7.1 and 7.2. Prices are listed on our <a href="/pricing">Pricing</a> page.</p>
 <ul>
   <li><strong>What Pro includes:</strong> no ads, high-quality 48 kHz recording, stereo recording and the volume button shortcut. Features available in the free version stay free. We may improve Pro over time and will not remove its main features from a plan you have already paid for during that paid period.</li>
+  <li><strong>When Pro ends:</strong> ads return; 48 kHz and stereo settings change back to 44.1 kHz mono; and the volume button shortcut turns off. Your recordings, edits and existing scheduled recordings are kept.</li>
+</ul>
+
+<h3 id="pro-play">7.1 Google Play version</h3>
+<ul>
   <li><strong>Plans:</strong> Pro is offered as monthly and yearly plans that <strong>renew automatically</strong>, and as monthly and yearly <strong>prepaid</strong> plans that do not renew. The price, currency, billing period and any taxes are shown on the purchase screen before you pay, and may differ by country.</li>
   <li><strong>Billing:</strong> all payments are made through Google Play using your Google account, under the <a href="https://play.google.com/about/play-terms/" rel="noopener">Google Play Terms of Service</a>. Google charges the renewal at the start of each new billing period unless you cancel before then.</li>
   <li><strong>Free trial:</strong> monthly and yearly plans may include a 3-day free trial for people who have not had Pro before, as decided by Google Play. <strong>When the trial ends, the paid plan starts and you are charged automatically</strong>, unless you cancel before the trial ends. Google Play shows the date the first payment will be taken.</li>
@@ -103,16 +115,27 @@
   <li><strong>Changing plans:</strong> you can switch between plans from the Pro screen. Google Play adjusts the charge for the time left on your current plan.</li>
   <li><strong>Refunds:</strong> refunds are handled under Google Play's refund policies. You can request one from Google Play, or write to us and we will help. This does not affect any rights you have under consumer law.</li>
   <li><strong>Price changes:</strong> if the price of a renewing plan changes, Google Play will tell you before the new price applies, and you can cancel before it does.</li>
-  <li><strong>When Pro ends:</strong> ads return; 48 kHz and stereo settings change back to 44.1 kHz mono; and the volume button shortcut turns off. Your recordings, edits and existing scheduled recordings are kept.</li>
   <li><strong>Offline use:</strong> the app checks your Pro status with Google Play and may keep Pro working for up to 7 days without an internet connection.</li>
-  <li><strong>Other stores:</strong> if you buy Pro through another app store, that store's billing, cancellation and refund rules apply instead of Google Play's.</li>
 </ul>
+
+<h3 id="pro-razorpay">7.2 Indus Appstore and Samsung Galaxy Store versions</h3>
+<ul>
+  <li><strong>Payment:</strong> Pro is paid through <strong>Razorpay</strong>, our payment provider. Razorpay's <a href="https://razorpay.com/terms/" rel="noopener">terms</a> and <a href="https://razorpay.com/privacy/" rel="noopener">privacy policy</a> also apply to the payment. Prices are in Indian rupees, and the final amount is shown before you pay.</li>
+  <li><strong>Prepaid plans:</strong> Pro is offered as a monthly plan (30 days) and a yearly plan (365 days). Each is a one-time, prepaid payment and <strong>does not renew automatically</strong>; you are never charged again unless you choose to buy again. If you buy again while Pro is still active, the new period is added to the time you have left.</li>
+  <li><strong>Free trial:</strong> a 3-day free trial is available once per device. No payment details are needed, and <strong>nothing is charged when the trial ends</strong>.</li>
+  <li><strong>Cancelling:</strong> because plans do not renew, there is nothing to cancel. Stopping using the app or uninstalling it does not give a refund for the unused part of a plan, except as described in our <a href="/refund-policy">Cancellation &amp; Refund Policy</a>.</li>
+  <li><strong>New phone:</strong> you can bring back Pro you have bought, for example on a new phone or after reinstalling the app, with <em>Restore purchased Pro</em> in the app, using your Razorpay payment ID (it starts with <code>pay_</code>) and the email address or phone number you gave when you paid.</li>
+  <li><strong>Refunds:</strong> see our <a href="/refund-policy">Cancellation &amp; Refund Policy</a>. This does not affect any rights you have under consumer law.</li>
+</ul>
+
+<h3 id="pro-switching">7.3 Switching between versions</h3>
+<p>Pro bought through Google Play and Pro bought through Razorpay are handled by separate systems. Pro bought in one version does not appear automatically in the other. If this happens to you, write to us (section 17); we will look at each case individually and try to resolve it.</p>
 
 <h2 id="ads">8. Ads</h2>
 <p>The free version shows ads provided by Google AdMob. Ads are created by third parties; we do not control their content and are not responsible for the products or services they advertise. How advertising data is handled is explained in the <a href="privacy.html#ads">Privacy Policy</a>.</p>
 
 <h2 id="third">9. Third-party services and open-source software</h2>
-<p>The app uses services from Google (Google Play, Google Play Billing and Google AdMob), which have their own terms and policies. The app also includes open-source software, such as the LAME MP3 encoder (licensed under the GNU Lesser General Public License). Each open-source component is licensed under its own terms, which you can read in the app under <em>Settings › About › Open-source licenses</em>. Those licences apply to those components and are not limited by these terms.</p>
+<p>The app uses services from Google (Google Play, Google Play Billing, Google AdMob and, in the Indus Appstore and Samsung Galaxy Store versions, Google Firebase) and, in those versions, Razorpay for payments. These services have their own terms and policies. The app also includes open-source software, such as the LAME MP3 encoder (licensed under the GNU Lesser General Public License). Each open-source component is licensed under its own terms, which you can read in the app under <em>Settings › About › Open-source licenses</em>. Those licences apply to those components and are not limited by these terms.</p>
 
 <h2 id="changes-app">10. Changes to the app</h2>
 <p>We may update, change or stop parts of the app, for example to fix problems, follow store or legal requirements, or because Android changes. Some updates may be needed for the app to keep working. If we stop offering Pro, we will tell you in advance and you will not be charged for any period after that.</p>
@@ -129,7 +152,7 @@
 <p>To the extent the law allows, you agree to compensate us for claims, losses and reasonable costs that arise because you used the app to break the law or another person's rights, including by recording someone unlawfully.</p>
 
 <h2 id="ending">14. Ending these terms</h2>
-<p>You can stop using the app at any time by uninstalling it; to stop payments, cancel your subscription as explained in section 7. If you seriously or repeatedly break these terms, we may stop providing the app or Pro to you, where the law and the store's rules allow. Sections 4, 6 and 11 to 15 continue to apply after these terms end.</p>
+<p>You can stop using the app at any time by uninstalling it; to stop payments for a Google Play plan that renews automatically, cancel your subscription as explained in section 7.1. Prepaid plans do not renew, so there are no further payments to stop. If you seriously or repeatedly break these terms, we may stop providing the app or Pro to you, where the law and the store's rules allow. Sections 4, 6 and 11 to 15 continue to apply after these terms end.</p>
 
 <h2 id="law">15. Governing law and disputes</h2>
 <p>These terms are governed by the laws of India. Subject to the next sentence, the courts at Kolkata, West Bengal, India have jurisdiction over any dispute about these terms or the app. If you are a consumer, you also keep the right to bring a complaint before the consumer forum or court where you live, and any mandatory consumer-protection laws of your country continue to apply. Before going to court, please contact our grievance officer so we can try to resolve the problem.</p>
@@ -146,7 +169,10 @@ Email: <a href="mailto:support.recorder@vnvtechsolutions.com">support.recorder@v
 </address>
 <p>We acknowledge every message within 2 business days, reply within 5 business days, and aim to resolve every complaint within 30 days.</p>
 
-<p class="meta" style="margin-top:40px">© 2026 V &amp; V Tech Solutions · <a href="privacy.html">Privacy Policy</a></p>
+<footer>
+<nav aria-label="Site"><a href="/">Home</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></nav>
+© 2026 V &amp; V Tech Solutions
+</footer>
 </main>
 </body>
 </html>

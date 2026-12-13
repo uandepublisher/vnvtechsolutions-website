@@ -14,14 +14,20 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/eurekord/eurekord-icon-32.png">
   <link rel="apple-touch-icon" href="/eurekord/eurekord-icon-180.png">
   <style>
+    :root { color-scheme: light; --bg: #f4f6fa; --text: #1d2330; --card: #ffffff; --line: #dbe4ef; --cell-line: #d3dde9; --soft: #eef4fb; --heading: #0e2a5c; --link: #0e2a5c; --button-bg: #0e2a5c; --muted: #5a6170; }
+    :root[data-theme="dark"] { color-scheme: dark; --bg: #0f1520; --text: #e3e8f0; --card: #161e2b; --line: #2a3647; --cell-line: #2f3c50; --soft: #1c2738; --heading: #a9c7ff; --link: #a9c7ff; --button-bg: #2b5aa8; --muted: #9aa3b2; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) { color-scheme: dark; --bg: #0f1520; --text: #e3e8f0; --card: #161e2b; --line: #2a3647; --cell-line: #2f3c50; --soft: #1c2738; --heading: #a9c7ff; --link: #a9c7ff; --button-bg: #2b5aa8; --muted: #9aa3b2; }
+    }
+
     * {
       box-sizing: border-box;
     }
 
     body {
       margin: 0;
-      background: #f4f6fa;
-      color: #1d2330;
+      background: var(--bg);
+      color: var(--text);
       font-family: Arial, "Noto Sans Bengali", sans-serif;
       line-height: 1.8;
       overflow-wrap: anywhere;
@@ -48,14 +54,14 @@
       max-width: 900px;
       margin: 24px auto;
       padding: 30px;
-      background: #ffffff;
-      border: 1px solid #dbe4ef;
+      background: var(--card);
+      border: 1px solid var(--line);
       border-radius: 14px;
     }
 
     h2,
     h3 {
-      color: #0e2a5c;
+      color: var(--heading);
       line-height: 1.5;
     }
 
@@ -68,12 +74,12 @@
     }
 
     a {
-      color: #0e2a5c;
+      color: var(--link);
       text-underline-offset: 3px;
     }
 
     a:focus-visible {
-      outline: 3px solid #0e2a5c;
+      outline: 3px solid var(--link);
       outline-offset: 4px;
     }
 
@@ -83,7 +89,7 @@
 
     .details {
       padding: 18px;
-      background: #eef4fb;
+      background: var(--soft);
       border-radius: 10px;
     }
 
@@ -104,7 +110,7 @@
       margin-top: 10px;
       padding: 12px 18px;
       border-radius: 8px;
-      background: #0e2a5c;
+      background: var(--button-bg);
       color: #ffffff;
       font-weight: 700;
       text-decoration: none;
@@ -124,19 +130,19 @@
     th,
     td {
       padding: 12px;
-      border: 1px solid #d3dde9;
+      border: 1px solid var(--cell-line);
       vertical-align: top;
       min-width: 140px;
     }
 
     th {
-      background: #eef4fb;
+      background: var(--soft);
     }
 
     hr {
       margin: 36px 0;
       border: 0;
-      border-top: 1px solid #dbe4ef;
+      border-top: 1px solid var(--line);
     }
 
     li {
@@ -145,9 +151,13 @@
 
     footer {
       padding: 0 20px 28px;
-      color: #5a6170;
+      color: var(--muted);
       text-align: center;
       font-size: 14px;
+    }
+
+    footer nav {
+      margin: 0 0 6px;
     }
 
     @media (max-width: 600px) {
@@ -157,6 +167,7 @@
       }
     }
   </style>
+  <script src="/theme.js"></script>
 </head>
 
 <body>
@@ -185,7 +196,7 @@
 
       <p>
         <strong>Last updated:</strong>
-        9 December 2026
+        13 December 2026
       </p>
     </div>
 
@@ -195,6 +206,12 @@
         Eurekord has <strong>no account and no sign-in</strong>, so there is no account to delete.
         Your recordings stay on your phone. We never upload them, so there is nothing on our side to delete for them.
         You can delete everything on your phone yourself.
+      </p>
+
+      <p>
+        In the Indus Appstore and Samsung Galaxy Store versions, we also keep a small amount of data on our servers
+        to provide Pro. To delete it, see
+        <a href="#server-data">Data on our servers (Indus Appstore and Samsung Galaxy Store versions)</a> below.
       </p>
 
       <h3>Delete your data on your phone</h3>
@@ -247,6 +264,11 @@
               <td>Reset or delete your advertising ID in your phone's Settings (usually Settings › Privacy › Ads, or Settings › Google › Ads)</td>
             </tr>
             <tr>
+              <td>Anonymous user ID, hashed device ID, Pro expiry date and purchase records (Indus Appstore and Samsung Galaxy Store versions only)</td>
+              <td>With us, in Google Firebase / Google Cloud, asia-south1 (Mumbai, India)</td>
+              <td>Ask us to delete them (see below). Purchase records are kept for as long as the law requires</td>
+            </tr>
+            <tr>
               <td>Emails you sent us</td>
               <td>With us, normally no longer than 2 years</td>
               <td>Ask us to delete them (see below)</td>
@@ -255,12 +277,47 @@
         </table>
       </div>
 
+      <h3 id="server-data">Data on our servers (Indus Appstore and Samsung Galaxy Store versions)</h3>
+
+      <p>
+        In these versions we keep an anonymous user ID, a hashed device ID, your Pro expiry date and your purchase records
+        (order ID, payment ID, plan, amount, time, and the email address and phone number you gave at checkout).
+        Details are in our <a href="/eurekord/privacy#purchases-razorpay">Privacy Policy</a>.
+      </p>
+
+      <p>
+        To delete this data, write to
+        <a href="mailto:support.recorder@vnvtechsolutions.com">support.recorder@vnvtechsolutions.com</a>
+        with the subject <strong>"Delete my data"</strong>, and include your Razorpay payment ID
+        (it starts with <code>pay_</code>) or the email address or phone number you gave when you paid.
+      </p>
+
+      <ul>
+        <li>
+          Purchase records are kept for as long as India's applicable tax and accounting laws require us to keep them,
+          even after you ask us to delete your data.
+        </li>
+        <li>
+          <strong>Once your Pro is deleted, it cannot be brought back, including with <em>Restore purchased Pro</em> in the app.</strong>
+        </li>
+      </ul>
+
+      <p>
+        <a class="email-button" href="mailto:support.recorder@vnvtechsolutions.com?subject=Delete%20my%20data">Email a data deletion request</a>
+      </p>
+
       <h3>Pro subscription</h3>
 
       <p>
-        Pro is sold through Google Play, and payments are handled by Google.
+        <strong>Google Play version:</strong> Pro is sold through Google Play, and payments are handled by Google.
         <strong>Uninstalling the app or clearing its data does not cancel a Pro subscription.</strong>
         To cancel, open the Google Play Store › Profile › Payments &amp; subscriptions › Subscriptions.
+      </p>
+
+      <p>
+        <strong>Indus Appstore and Samsung Galaxy Store versions:</strong> Pro is paid through Razorpay as a prepaid plan
+        that does not renew, so there is nothing to cancel. Uninstalling the app or clearing its data does not delete
+        your data on our servers; ask us as described above.
       </p>
 
       <h3>Emails you sent us</h3>
@@ -292,6 +349,9 @@
 
   </main>
 
-  <footer>© 2026 V &amp; V Tech Solutions</footer>
+  <footer>
+    <nav aria-label="Site"><a href="/">Home</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></nav>
+    © 2026 V &amp; V Tech Solutions
+  </footer>
 </body>
 </html>

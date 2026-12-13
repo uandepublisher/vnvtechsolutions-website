@@ -4,13 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>V &amp; V Tech Solutions – Mobile and desktop apps</title>
-<meta name="description" content="V &amp; V Tech Solutions (Vision and Value), Kolkata, develops and publishes mobile and desktop apps, including Shubho Parinay (matrimony) and Eurekord - Voice Recorder.">
+<meta name="description" content="V &amp; V Tech Solutions, Kolkata, develops and publishes mobile and desktop apps, including Shubho Parinay (matrimony) and Eurekord - Voice Recorder.">
 <link rel="icon" type="image/png" sizes="32x32" href="/vnv-icon-32.png">
 <link rel="apple-touch-icon" href="/vnv-icon-180.png">
 <style>
-  :root { --bg:#ffffff; --text:#1d1d1f; --muted:#5f6368; --line:#e3e3e8; --accent:#c62828; --box:#f6f6f8; }
+  :root { color-scheme:light; --bg:#ffffff; --text:#1d1d1f; --muted:#5f6368; --line:#e3e3e8; --accent:#c62828; --box:#f6f6f8; }
+  :root[data-theme="dark"] { color-scheme:dark; --bg:#121216; --text:#ececf1; --muted:#a3a3ad; --line:#2c2c34; --accent:#ff6b6b; --box:#1c1c22; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg:#121216; --text:#ececf1; --muted:#a3a3ad; --line:#2c2c34; --accent:#ff6b6b; --box:#1c1c22; }
+    :root:not([data-theme="light"]) { color-scheme:dark; --bg:#121216; --text:#ececf1; --muted:#a3a3ad; --line:#2c2c34; --accent:#ff6b6b; --box:#1c1c22; }
   }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif; overflow-wrap:anywhere; }
@@ -30,7 +31,9 @@
   .brand img { display:block; width:100%; max-width:240px; height:auto; margin:0 auto; }
   .tagline { text-align:center; color:var(--muted); margin:0 0 32px; }
   footer { color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); margin-top:48px; padding-top:16px; text-align:center; }
+  footer nav { margin:0 0 6px; }
 </style>
+<script src="/theme.js"></script>
 </head>
 <body>
 <main>
@@ -46,7 +49,7 @@
   <div>
   <h3>Eurekord - Voice Recorder</h3>
   <p>A voice recorder for Android with scheduled recording, editing and a volume button shortcut. Your recordings stay on your phone.</p>
-  <p><a href="/eurekord/privacy">Privacy Policy</a> · <a href="/eurekord/terms">Terms of Use</a> · <a href="/eurekord/delete-data">Delete your data</a><br>
+  <p><a href="/eurekord/privacy">Privacy Policy</a> · <a href="/eurekord/terms">Terms of Use</a> · <a href="/pricing">Pricing</a> · <a href="/refund-policy">Cancellation &amp; Refund</a> · <a href="/shipping">Shipping &amp; Delivery</a> · <a href="/eurekord/delete-data">Delete your data</a><br>
   Support: <a href="mailto:support.recorder@vnvtechsolutions.com">support.recorder@vnvtechsolutions.com</a></p>
   </div>
 </div>
@@ -70,7 +73,10 @@ V &amp; V Tech Solutions<br>
 </address>
 <p>For help with an app, please write to that app's support address above.</p>
 
-<footer>© 2026 V &amp; V Tech Solutions</footer>
+<footer>
+<nav aria-label="Site"><a href="/">Home</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></nav>
+© 2026 V &amp; V Tech Solutions
+</footer>
 </main>
 </body>
 </html>
