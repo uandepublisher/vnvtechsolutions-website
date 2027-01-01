@@ -42,7 +42,7 @@
 <main>
 <img src="/biodata/biodata-icon-96.webp" srcset="/biodata/biodata-icon-192.webp 2x" width="64" height="64" alt="Bengali Marriage Biodata Maker icon" style="display:block;border-radius:14px;margin:0 0 12px">
 <h1>Privacy Policy</h1>
-<p class="meta">Bengali Marriage Biodata Maker (Android app) · V &amp; V Tech Solutions<br>Last updated: 31 December 2026</p>
+<p class="meta">Bengali Marriage Biodata Maker (Android app) · V &amp; V Tech Solutions<br>Last updated: 1 January 2027</p>
 <div class="box">
   <strong>The short version</strong>
   <ul>
@@ -50,8 +50,9 @@
     <li>The app has no account and no sign-in.</li>
     <li>A biodata leaves your phone only when you save or share it yourself.</li>
     <li>The free version shows ads from Google AdMob. Google collects some device data to show and measure those ads. Pro removes the ads.</li>
+    <li>The app sends usage statistics, such as which template was chosen, through Google Analytics for Firebase. They never contain anything you write in a biodata. You can turn them off in Settings.</li>
     <li>In the Google Play version, Google Play handles payments and we keep no purchase data on our servers.</li>
-    <li>In the PhonePe Appstore version, Razorpay handles payments. To run Pro we keep a small purchase record on a server in India, without your biodata (see section 5).</li>
+    <li>In the PhonePe Appstore version, Razorpay handles payments. To run Pro we keep a small purchase record on a server in India, without your biodata (see section 6).</li>
     <li>We never receive your full card number, CVV, UPI PIN or bank password.</li>
   </ul>
 </div>
@@ -62,6 +63,7 @@
     <li>অ্যাপে কোনো অ্যাকাউন্ট বা লগইন নেই।</li>
     <li>আপনি নিজে সেভ বা শেয়ার করলে তবেই বায়োডাটা ফোনের বাইরে যায়।</li>
     <li>ফ্রি সংস্করণে Google AdMob-এর বিজ্ঞাপন আছে। এর জন্য Google ফোনের কিছু তথ্য নেয়। প্রো-তে বিজ্ঞাপন নেই।</li>
+    <li>কোন টেমপ্লেট ও বোতাম ব্যবহার হচ্ছে, তার হিসাব Google Analytics-এ যায়। আপনার লেখা বায়োডাটার কোনো তথ্য তাতে থাকে না। সেটিংস থেকে এটি বন্ধ করা যায়।</li>
     <li>ফোনপে অ্যাপস্টোরের সংস্করণে প্রো কিনলে, কেনা শুরু করলে বা ফেরালে তার সামান্য হিসাব ভারতের একটি সার্ভারে থাকে, তাতে বায়োডাটার কোনো তথ্য থাকে না।</li>
     <li>আপনার পুরো কার্ড নম্বর, CVV, UPI PIN বা ব্যাংকের পাসওয়ার্ড আমরা কখনো পাই না।</li>
     <li>এটি শুধু সারাংশ। নিচের ইংরেজি নীতিটিই পূর্ণ ও চূড়ান্ত।</li>
@@ -73,6 +75,7 @@
     <li><a href="#data">What data is involved</a></li>
     <li><a href="#sharing">Saving and sharing a biodata</a></li>
     <li><a href="#ads">Advertising (free version)</a></li>
+    <li><a href="#usage">Usage statistics</a></li>
     <li><a href="#purchases">Pro purchases</a></li>
     <li><a href="#permissions">Permissions and internet use</a></li>
     <li><a href="#feedback">Feedback and email</a></li>
@@ -109,6 +112,7 @@ Email: <a href="mailto:support.biodataapp@vnvtechsolutions.com">support.biodataa
     <tr><td>Purchase record: payment ID, plan, time of purchase, start and end of Pro, refund status, and a random installation ID made by the app. While a purchase is being made, also the amount and the payment link — <em>PhonePe Appstore version, only if you start to buy, buy or restore Pro</em></td><td>Google Firebase / Google Cloud, region asia-south1 (Mumbai, India), and your phone</td><td>Us, and Google as our service provider</td><td>Turning Pro on, restoring it on another phone, handling refunds and keeping the records the law requires</td></tr>
     <tr><td>Phone number and email address you give Razorpay when you pay — <em>PhonePe Appstore version</em></td><td>Razorpay</td><td>Razorpay, and us through our Razorpay account. Razorpay's messages to our server may contain them, but our server does not store or log them.</td><td>Processing the payment, sending your receipt, and answering support and refund requests</td></tr>
     <tr><td>Advertising and device data in the free version: IP address (from which an approximate location can be estimated), Android advertising ID and app set ID, ad interactions (such as ad views and taps), diagnostic data (such as crashes and performance)</td><td>Collected by the Google Mobile Ads SDK and sent to Google</td><td>Google and its advertising partners, under Google's own policies</td><td>Showing ads, measuring them, analytics and preventing fraud</td></tr>
+    <tr><td>Usage statistics, unless you turn them off: which templates and buttons are used, how far the form was filled (step number only), a random app-instance ID, and basic device data (see section 5)</td><td>Sent to Google Analytics for Firebase</td><td>Us, and Google as our service provider</td><td>Learning which templates are liked and where people get stuck, so that we can improve the app</td></tr>
   </tbody>
 </table>
 </div>
@@ -131,57 +135,79 @@ Email: <a href="mailto:support.biodataapp@vnvtechsolutions.com">support.biodataa
   <li><strong>Pro:</strong> while Pro is active the app shows no ads and does not load any.</li>
 </ul>
 
-<h2 id="purchases">5. Pro purchases</h2>
+<h2 id="usage">5. Usage statistics</h2>
+<p>To learn what works and what does not, the app uses <strong>Google Analytics for Firebase</strong>, in both the free version and Pro. It starts only after you accept our terms. <strong>Your name, photo, phone number, email, address, dates, religion, community and everything else you write in a biodata are never sent.</strong></p>
+<p>What the app sends:</p>
+<ul>
+  <li>that a new biodata was started, and its language (Bengali or English);</li>
+  <li>which template was chosen, whether it is a free or a Pro template, and that the preview was opened;</li>
+  <li>which step of the form was reached, as a number from 1 to 6 only;</li>
+  <li>that a PDF or image was created, saved or shared, and with which template, but not the file, its name or the app you shared it to;</li>
+  <li>that the Pro screen was opened and from where, and that a purchase was started, completed or failed, with the plan;</li>
+  <li>whether a reward video was finished or closed early;</li>
+  <li>which button you chose in the message that asks how you like the app;</li>
+  <li>which store version of the app you use, and whether Pro is active.</li>
+</ul>
+<p>What Google Analytics also collects by itself: a random app-instance ID, phone model, Android and app version, phone language, the store or link the app was installed from, approximate location (city and country) estimated from the IP address, when the app is first opened, used, updated or removed, and views and taps of AdMob ads. In the Google Play version it also records the product and price of a Google Play purchase.</p>
+<p>We have turned off the collection of your advertising ID, ad personalisation and automatic screen reporting in this tool. We do not use these statistics to find out who you are. A template's name can hint at a family's tradition, but we look only at totals, not at individual people.</p>
+<ul>
+  <li><strong>Your choice:</strong> turn off "Send usage statistics" (<span lang="bn">ব্যবহারের হিসাব পাঠান</span>) in the app's Settings. Sending stops at once and the app-instance ID on your phone is reset. Everything else in the app works as before.</li>
+  <li><strong>European Economic Area, United Kingdom and Switzerland:</strong> nothing is sent unless you have given consent through Google's consent message.</li>
+</ul>
+
+<h2 id="purchases">6. Pro purchases</h2>
 <h3 id="purchases-play">Google Play version</h3>
-<p>Pro is sold through <strong>Google Play</strong>, which processes your payment under Google's own terms and privacy notices. The app receives from Google Play only what it needs to turn Pro on: which plan you bought, whether it is active, and a purchase reference. We never receive your payment details, and we keep no purchase data on our servers. If you contact us about a purchase, we may ask for your Google Play order number.</p>
+<p>Pro is sold through <strong>Google Play</strong>, which processes your payment under Google's own terms and privacy notices. The app receives from Google Play only what it needs to turn Pro on: which plan you bought, whether it is active, and a purchase reference. We never receive your payment details, and we keep no purchase data on our servers. If you contact us about a purchase, we may ask for your Google Play order number. If usage statistics are on, Google Analytics also counts the purchase (see section 5).</p>
 <h3 id="purchases-razorpay">PhonePe Appstore version</h3>
 <p>Pro is paid through <strong>Razorpay</strong>, which processes your payment under the <a href="https://razorpay.com/privacy/" rel="noopener">Razorpay Privacy Policy</a>. The payment page opens in your browser. Your payment details are handled by Razorpay. <strong>We never receive your full card number, CVV, UPI PIN or bank password.</strong> Razorpay's messages to our server may include your phone number, email address, UPI ID, bank name or the last 4 digits of your card; our server does not store or log them. We can see payment details of this kind in our Razorpay account.</p>
 <p>To provide Pro, our server keeps the purchase record listed in section 2. When the app buys, restores or checks Pro, it sends our server only the plan, the payment ID or payment reference, and the random installation ID. Opening the Pro screen also asks the server for the current prices, without any ID. <strong>The app never sends your name, photo, phone number or biodata to our server.</strong></p>
 <p>Our own code does not store your IP address. Google Cloud, which runs the server, automatically keeps technical request logs, which can include your IP address, normally for 30 days.</p>
 
-<h2 id="permissions">6. Permissions and internet use</h2>
+<h2 id="permissions">7. Permissions and internet use</h2>
 <ul>
   <li><strong>Photo:</strong> the app receives only the photo you pick, or one you take with your phone's camera app. It has no camera or gallery permission and cannot look through your other photos.</li>
-  <li><strong>Internet and network state:</strong> used for ads, for checking that you are online when a step needs it, and for buying and checking Pro. To check the connection, the app requests an empty page from Google. This request may use an unencrypted connection; it carries nothing from your biodata.</li>
+  <li><strong>Internet and network state:</strong> used for ads, for usage statistics, for checking that you are online when a step needs it, and for buying and checking Pro. To check the connection, the app requests an empty page from Google. This request may use an unencrypted connection; it carries nothing from your biodata.</li>
   <li><strong>Advertising ID, and Android's Ad Services for attribution and topics:</strong> used by the ads in the free version.</li>
+  <li><strong>Install referrer:</strong> used by the usage statistics to see which store or link the app was installed from.</li>
   <li><strong>Google Play Billing</strong> (Google Play version): to buy and check Pro.</li>
 </ul>
 <p>The ads SDK also adds a few technical permissions, such as keeping the phone awake for a moment while it finishes its work.</p>
 
-<h2 id="feedback">7. Feedback and email</h2>
-<p>The app may ask how you like it. "Rate us", where available, opens the app store you got the app from. "Send feedback" opens your own email app with the app's name and version filled in; nothing is sent unless you send the email. We use your email address and message only to answer you.</p>
+<h2 id="feedback">8. Feedback and email</h2>
+<p>The app may ask how you like it. "Rate us", where available, opens the app store you got the app from. "Send feedback" opens your own email app with the app's name and version filled in; no message is sent unless you send the email. Which button you choose is counted in the usage statistics, if they are on. We use your email address and message only to answer you.</p>
 
-<h2 id="backup">8. Backup and moving to a new phone</h2>
+<h2 id="backup">9. Backup and moving to a new phone</h2>
 <ul>
   <li><strong>Cloud backup:</strong> your biodata is <strong>not</strong> included in Android's cloud backup.</li>
   <li><strong>Moving to a new phone:</strong> if you copy data directly from your old phone to a new one using Android's transfer tool, your biodata may be copied too, without passing through the cloud. On older versions of Android (8.1 and earlier) it is not copied.</li>
   <li>Backup tools made by phone manufacturers may work differently. To keep a safe copy, save your biodata as a PDF.</li>
 </ul>
 
-<h2 id="retention">9. How long data is kept and how to delete it</h2>
+<h2 id="retention">10. How long data is kept and how to delete it</h2>
 <ul>
   <li><strong>On your phone:</strong> biodata, photos and settings stay until you delete them in the app, clear the app's data or uninstall the app. PDF and image files you saved must be deleted separately from the folder they are in.</li>
   <li><strong>Advertising data</strong> collected by Google is kept under Google's retention policies.</li>
+  <li><strong>Usage statistics</strong> linked to an app-instance ID are kept in Google Analytics for up to 14 months. Reports that show only totals may be kept longer.</li>
   <li><strong>PhonePe Appstore version:</strong> purchase records on our server and in our Razorpay account are kept for as long as India's tax and accounting laws require. The amount and the payment link are kept on our server for about 60 days, even if you do not complete the payment; after that the amount remains only in our Razorpay account and accounting records. Attempts to restore Pro with a wrong payment ID are remembered for about 2 hours, to stop guessing. We delete the random installation ID when you ask us, or when we no longer need it. Pro already on that phone may continue until it ends, and if you use Pro there again the ID may be created again.</li>
   <li><strong>Emails</strong> you send us are normally kept for no longer than 2 years.</li>
 </ul>
 <p>We hold no copy of your biodata, so there is nothing on our side to delete for it. To ask about or delete purchase data, write to <a href="mailto:support.biodataapp@vnvtechsolutions.com">support.biodataapp@vnvtechsolutions.com</a> with your Razorpay payment ID (it starts with <code>pay_</code>).</p>
 
-<h2 id="security">10. Security</h2>
-<p>Your biodata is stored in the app's private storage, which other apps cannot read. Data sent to our server and Razorpay, and the data sent by the ads SDK, is encrypted in transit. The only exception is the empty connection check described in section 6. No method is completely secure, though: anyone who can unlock your phone may be able to open the app, so please use a screen lock.</p>
+<h2 id="security">11. Security</h2>
+<p>Your biodata is stored in the app's private storage, which other apps cannot read. Data sent to our server and Razorpay, and the data sent by the ads and usage statistics tools, is encrypted in transit. The only exception is the empty connection check described in section 7. No method is completely secure, though: anyone who can unlock your phone may be able to open the app, so please use a screen lock.</p>
 
-<h2 id="children">11. Children</h2>
+<h2 id="children">12. Children</h2>
 <p>The app is for making marriage biodata. It is meant for people aged 18 and over and is not directed at children. If you believe a child is using the app, contact us and we will help.</p>
 
-<h2 id="transfers">12. International processing</h2>
-<p>We are based in India. The app does not send your biodata anywhere by itself. Data collected by Google for ads and Google Play purchases may be processed by Google in India and in other countries. In the PhonePe Appstore version, our purchase records are stored in Mumbai, India, and payments are processed by Razorpay.</p>
+<h2 id="transfers">13. International processing</h2>
+<p>We are based in India. The app does not send your biodata anywhere by itself. Data collected by Google for ads, usage statistics and Google Play purchases may be processed by Google in India and in other countries. In the PhonePe Appstore version, our purchase records are stored in Mumbai, India, and payments are processed by Razorpay.</p>
 
-<h2 id="rights">13. Your rights</h2>
+<h2 id="rights">14. Your rights</h2>
 <p>Depending on where you live, you may have the right to know what personal data is processed about you, to correct or erase it, to withdraw consent, to nominate another person to use your rights if you die or become unable to (India), to object to or restrict processing and receive your data in a portable format (EEA/UK), and to complain to a regulator, without being treated unfairly for using these rights.</p>
-<p>Your biodata is on your phone and under your control: you can read, change or delete it in the app at any time. For advertising data, Google's own tools are often the quickest route. For purchase data, or anything else, write to us as described in section 14.</p>
-<p>In India, you may complain to the <strong>Data Protection Board of India</strong> after first raising the issue with our grievance officer. In the EEA or UK, you may complain to your local data protection authority. There, we rely on your consent for personalised ads, on our contract with you to provide the app and Pro, on our legal duty to keep purchase records, and on our legitimate interest in keeping the app secure and free of fraud.</p>
+<p>Your biodata is on your phone and under your control: you can read, change or delete it in the app at any time. For advertising data, Google's own tools are often the quickest route. For purchase data, or anything else, write to us as described in section 15. You can turn usage statistics off in Settings. They are not linked to your name, so we usually cannot tell which entries are yours.</p>
+<p>In India, you may complain to the <strong>Data Protection Board of India</strong> after first raising the issue with our grievance officer. In the EEA or UK, you may complain to your local data protection authority. There, we rely on your consent for personalised ads and usage statistics, on our contract with you to provide the app and Pro, on our legal duty to keep purchase records, and on our legitimate interest in keeping the app secure and free of fraud.</p>
 
-<h2 id="grievance">14. Contact and grievance officer</h2>
+<h2 id="grievance">15. Contact and grievance officer</h2>
 <p>For questions about this policy, to use your rights, or to make a complaint:</p>
 <address>
 <strong>Bharati Pal</strong>, Grievance Officer<br>
@@ -191,7 +217,7 @@ Email: <a href="mailto:support.biodataapp@vnvtechsolutions.com">support.biodataa
 </address>
 <p>We will acknowledge your complaint within 48 hours and resolve it within one month of receipt.</p>
 
-<h2 id="changes">15. Changes to this policy</h2>
+<h2 id="changes">16. Changes to this policy</h2>
 <p>We may update this policy when the app or the law changes. The "Last updated" date at the top shows when it last changed. If a change affects how your personal data is used in an important way, we will tell you in the app before it takes effect.</p>
 
 <footer>
